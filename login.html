@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="login-page">
+    <div class="login-card">
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="username" required />
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password" required />
+        </div>
+
+        <p class="error-msg hidden" id="loginError">
+          Invalid username or password
+        </p>
+
+        <button type="submit" class="btn-submit">Login</button>
+      </form>
+
+      <!-- Demo Users -->
+      <div class="demo-avatars">
+        <div class="demo-avatar" data-user="male" data-pass="male123">
+          <img src="assets/male.png" alt="Male" />
+          <span>Male</span>
+        </div>
+
+        <div class="demo-avatar" data-user="female" data-pass="female123">
+          <img src="assets/female.png" alt="Female" />
+          <span>Female</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

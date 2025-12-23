@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attached</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="loader-heart"></div>
+</div>
+
+<!-- NAV -->
+<nav class="main-nav">
+  <div class="container nav-container">
+
+    <!-- LEFT -->
+    <div class="nav-logo">
+      <img src="assets/heart.png" alt="logo">
+      <span>Attached.</span>
+    </div>
+
+    <!-- CENTER -->
+    <ul class="nav-links">
+      <li><a href="#heroo" class="active">Home</a></li>
+      <li><a href="#stylee">Styles</a></li>
+      <li><a href="#statt">Statistics</a></li>
+      <li><a href="#abttt">About</a></li>
+      <li><a href="#gall">Gallery</a></li>
+      <li><a href="#qoo">Quotes</a></li>
+    </ul>
+
+    <!-- RIGHT -->
+    <div class="nav-actions">
+      <a href="login.html" class="login-btn">Login</a>
+
+
+      <div class="lang-switch">
+        <button class="lang active">EN</button>
+        <button class="lang">AR</button>
+      </div>
+
+      <button class="icon-btn" id="themeToggle">
+        <img src="assets/moon.png" alt="theme">
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="heroo">
+  <div class="container hero-container">
+
+    <div class="hero-text">
+      <span class="badge">Discover Your Emotional Pattern</span>
+
+      <h1>
+        <span class="green">Discover Your</span><br>
+        <span class="peach">Attachment</span><br>
+        <span class="blue">Style</span>
+      </h1>
+
+      <p>Your emotional patterns shape your relationships.</p>
+
+      <button class="hero-btn">
+        Learn the Styles
+        <img src="assets/book.png" alt="">
+      </button>
+    </div>
+
+    <div class="hero-card">
+      <img src="assets/bigheart.png" alt="heart">
+    </div>
+
+    
+  <!-- LOGIN MODAL -->
+  <!-- <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <h2>Login</h2>
+
+    
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="username" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password" required>
+        </div>
+
+        <p class="error-msg hidden" id="loginError">
+          Invalid username or password
+        </p>
+
+        <button type="submit" class="btn-submit">Login</button>
+      </form>
+
+     <div class="demo-avatars">
+  <div class="demo-avatar" data-user="male" data-pass="male123" title="Login as Male">
+    <img src="assets/male.png" alt="Male">
+    <span>Male</span>
+  </div>
+  <div class="demo-avatar" data-user="female" data-pass="female123" title="Login as Female">
+    <img src="assets/female.png" alt="Female">
+    <span>Female</span>
+  </div>
+</div>
+
+      </p>
+    </div>
+  </div> -->
+
+</section>
+
+  </div>
+</section>
+
+<section id="stylee">
+<div class="att-header">
+  <h2 class="att-title">THE FOUR ATTACHMENT STYLES</h2>
+  <p class="att-subtitle">Learn about the four main attachment style types</p>
+</div>
+
+
+ <div class="attachment-container">
+    <div class="attachment-box stat-secure">
+         <img src="assets/onee.png" alt="">
+      <h3>Secure</h3>
+      <p>Balanced, trusting, and open to intimacy. Comfortable with both closeness and independence.</p>
+      <div class="attachment-more">
+        <ul>
+          <li>Healthy emotional regulation</li>
+          <li>Trusts others easily</li>
+          <li>Comfortable with vulnerability</li>
+          <li>Balanced need for connection and autonomy</li>
+        </ul>
+      </div>
+      <button class="attachment-toggle">Read More</button>
+    </div>
+
+    
+    <div class="attachment-box stat-anxious">
+         <img src="assets/two.png" alt="">
+      <h3>Anxious</h3>
+      <p>Fears abandonment, needs constant reassurance. Seeks close connection.</p>
+      <div class="attachment-more">
+        <ul>
+          <li>Preoccupied with relationships</li>
+          <li>Seeks constant validation</li>
+          <li>Fear of being left alone</li>
+          <li>Highly sensitive to partner's moods</li>
+        </ul>
+      </div>
+      <button class="attachment-toggle">Read More</button>
+    </div>
+
+    <div class="attachment-box stat-avoidant">
+        <img src="assets/three.png" alt="">
+      <h3>Avoidant</h3>
+      <p>Values independence, avoids emotional closeness. Prefers self-reliance and keeps distance.</p>
+      <div class="attachment-more">
+        <ul>
+          <li>Highly values independence</li>
+          <li>Uncomfortable with emotional intimacy</li>
+          <li>Suppresses emotions</li>
+          <li>Prefers to handle things alone</li>
+        </ul>
+      </div>
+      <button class="attachment-toggle">Read More</button>
+    </div>
+
+    <div class="attachment-box stat-disorganized">
+         <img src="assets/four.png" alt="">
+      <h3>Disorganized</h3>
+      <p>Push and pull behavior, fear of closeness. Conflicted between wanting and fearing intimacy.</p>
+      <div class="attachment-more">
+        <ul>
+          <li>Unpredictable relationship patterns</li>
+          <li>Both craves and fears intimacy</li>
+          <li>Often stems from trauma</li>
+          <li>Difficulty trusting self and others</li>
+        </ul>
+      </div>
+      <button class="attachment-toggle">Read More</button>
+    </div>
+  </div>
+</section>
+  <section class="patterns-section">
+
+  <h2 class="patterns-title">YOU ARE NOT ALONE</h2>
+  <p class="patterns-subtitle">
+    Millions share these patterns. Understanding the landscape helps us find our place in it.
+  </p>
+
+  <!-- Charts -->
+   <section id="statt">
+
+  
+  <div class="patterns-charts">
+    <div class="chart-card">
+      <img src="assets/Icon.png" alt="Distribution Chart">
+      <span class="chart-label">Distribution</span>
+    </div>
+
+    <div class="chart-card">
+      <img src="assets/Icon-1.png" alt="Percentages Chart">
+      <span class="chart-label peach">Percentages</span>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="patterns-stats" id="patternsStats"></div>
+
+</section>
+
+
+<section class="about-section" id="abttt">
+
+  <h2 class="about-title">
+    ABOUT<br>
+    ATTACHMENT STYLES
+  </h2>
+
+  <div class="about-grid" id="aboutGrid"></div>
+
+</section>
+
+<section class="quotes-section" id="qoo">
+
+  <h2 class="quotes-title">INSPIRING QUOTES</h2>
+
+  <div class="quotes-slider">
+    <p class="quote-text" id="quoteText"></p>
+  </div>
+
+  <div class="quotes-dots" id="quoteDots"></div>
+
+</section>
+
+  <section class="attachment-gallery" id="gall">
+    <h1>ATTACHMENT GALLERY</h1>
+    <p>Inspiring images reflecting the beauty of human connection</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="assets/Image (Gallery 2).png" alt="Friends hugging">
+      </div>
+
+      <div class="gallery-item">
+        <img src="assets/Image (Gallery 4).png" alt="Couple talking on couch">
+      </div>
+    </div>
+
+    <div >
+<a href="gallery.html" class="gallerybtn">View Full Gallery</a>
+
+    </div>
+  </section>
+
+<section class="contact-section">
+  <h2>Contact Us</h2>
+  <p class="contact-subtitle">
+    Have questions or thoughts? We'd love to hear from you.
+  </p>
+
+  <form id="contactForm" onsubmit="return validateForm()">
+    <div class="form-group">
+      <input type="text" id="name" placeholder="Your Name" />
+      <span class="error" id="nameError"></span>
+    </div>
+
+    <div class="form-group">
+      <input type="email" id="email" placeholder="Your Email" />
+      <span class="error" id="emailError"></span>
+    </div>
+
+    <div class="form-group">
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <span class="error" id="messageError"></span>
+    </div>
+
+    <button class="button" type="submit">Send Message</button>
+  </form>
+
+  <p class="success-message" id="successMessage">
+    Your message has been sent successfully 
+  </p>
+</section>
+
+
+
+
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <h3>Attached.</h3>
+      <p>Understanding emotional patterns to build healthier relationships.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">Attachment Styles</a>
+      <a href="#">Statistics</a>
+      <a href="#">Gallery</a>
+      <a href="#">Quotes</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Attached. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
